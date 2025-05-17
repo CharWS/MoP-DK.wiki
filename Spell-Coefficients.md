@@ -19,16 +19,16 @@
 ## Naked
 |Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |   |   |
-|Frost Strike Off-hand|   |   |   |   |   |   |
-|Howling Blast|   |   |   |   |   |   |
-|Obliterate|   |   |   |   |   |   |
-|Obliterate Off-hand|   |   |   |   |   |   |
-|Frost Fever|   |   |   |   |   |   |
-|Blood Plague|   |   |   |   |   |   |
-|Plague Strike|   |   |   |   |   |   |
-|Plague Strike Off-hand|   |   |   |   |   |   |
-|Melee|   |   |   |   |   |   |
+|Frost Strike|   |   |   |   |   | 16.00  |
+|Frost Strike Off-hand|   |   |   |   |   |  16.00 |
+|Howling Blast|   |   |   |   |   | 16.00  |
+|Obliterate|   |   |   |   |   | 16.00  |
+|Obliterate Off-hand|   |   |   |   |   | 16.00  |
+|Frost Fever|   |   |   |   |   |  16.00 |
+|Blood Plague|   |   |   |   |   | 16.00  |
+|Plague Strike|   |   |   |   |   | 16.00  |
+|Plague Strike Off-hand|   |   |   |   |   | 16.00  |
+|   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
@@ -36,20 +36,21 @@
 ![image](https://github.com/user-attachments/assets/4fef9fca-b171-47f8-8234-98cccc6d76d8)
 
 ## With Gear
-|Spell Name|Base Dmg|Gear Avg|Gear Min|Gear Max|Attack Power|
-|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |   |
-|Frost Strike Off-hand|   |   |   |   |   |
-|Howling Blast|   |   |   |   |   |
-|Obliterate|   |   |   |   |   |
-|Obliterate Off-hand|   |   |   |   |   |
-|Frost Fever|   |   |   |   |   |
-|Blood Plague|   |   |   |   |   |
-|Plague Strike|   |   |   |   |   |
-|Melee|   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+|Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
+|---|---|---|---|---|---|---|
+|Frost Strike|   |   |   |   |  16756 | 16.00  |
+|Frost Strike Off-hand|   |   |   |   | 16756  | 16.00  |
+|Howling Blast|   |   |   |   |  16756 | 16.00  |
+|Obliterate|   |   |   |   |  16756 |  16.00 |
+|Obliterate Off-hand|   |   |   |   | 16756  | 16.00  |
+|Frost Fever|   |   |   |   | 16756  |  16.00 |
+|Blood Plague|   |   |   |   |  16756 | 16.00  |
+|Plague Strike|   |   |   |   | 16756  |  16.00 |
+|Plague Strike Off-hand|   |   |   |   |  16756 |  16.00 |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
 
 ![image](https://github.com/user-attachments/assets/40de5589-2f6f-47e4-a1df-968974e8eff3)
 
