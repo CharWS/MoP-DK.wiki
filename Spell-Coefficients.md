@@ -20,6 +20,27 @@
 https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-done&source=2
 ![naked blood](https://github.com/user-attachments/assets/787318dd-9a98-4208-bbf8-6d3cbc69f749)
 
+## Geared
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|
+|---|---|---|---|---|---|
+|DRW Melee|   |2301|2301|2301|12780|
+|Blood Parasite|   |1099.3|1099|1100|12780|
+|Blood Boil|   |5713.6|5414|6026|12780|
+|Death Strike|   |5933.7|5931|5937|12780|
+|Rune Strike|   |5596.2|5593|5599|12780|
+|Heart Strike|   |2436.9|2436|2438|12780|
+|Death and Decay|   |843.9|843|844|12780|
+|Soul Reaper|   |2324.9|2323|2326|12780|
+|Melee|   |1788.3|1787|1790|12780|
+|Blood Plague|   |2216.1|2216|2217|12780|
+|Plague Strike|   |2270.4|2268|2271|12780|
+|   |   |   |   |   |674|
+|   |   |   |   |   |674|
+|   |   |   |   |   |674|
+
+https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-done&source=2
+![gear blood](https://github.com/user-attachments/assets/fc393eeb-3d34-4fa9-904b-d90c5b9879b7)
+
 # Frost
 ## Naked
 |Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
