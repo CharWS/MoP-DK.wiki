@@ -94,7 +94,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 |Scourge Strike|597+135%|703.3|701|705|822|20%|
 |Blood Plague|166|627.8|627|628|822|20%|
 |Frost Fever|140|473.5|473|474|822|20%|
-|Festering Strike|454+200%|966.9|965|969|822|20%|
+|Festering Strike|540+200%|966.9|965|969|822|20%|
 |Death and Decay|26|94.3|94|95|822|20%|
 |Plague Strike|466+100%|450.5|435|454|822|20%|
 |Melee|8-12|121|120|123|822|20%|
@@ -113,7 +113,7 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 |Scourge Strike|597+135%|4087|4085|4089|10918|20%|
 |Blood Plague|166|5585.1|5585|5586|10918|20%|
 |Frost Fever|140|4604.9|4604|4605|10918|20%|
-|Festering Strike|454+200%|5980|5978|5982|10918|20%|
+|Festering Strike|540+200%|5980|5978|5982|10918|20%|
 |Death and Decay|26|1349.4|1349|1350|10918|20%|
 |Plague Strike|466+100%|3059.2|3058|3061|10918|20%|
 |Soul Reaper|130%|3119.6|3118|3121|10918|20%|
