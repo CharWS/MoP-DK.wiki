@@ -92,3 +92,6 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 |   |   |   |   |   |10918|20%|
 |   |   |   |   |   |10918|20%|
 |   |   |   |   |   |10918|20%|
+
+https://www.warcraftlogs.com/reports/xTH8wvraC7PkWzBL?fight=last&type=damage-done&source=2
+![gear unholy](https://github.com/user-attachments/assets/12f8c5e1-8378-42e0-968a-71eef29bec81)
