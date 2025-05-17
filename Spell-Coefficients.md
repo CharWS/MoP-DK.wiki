@@ -13,7 +13,7 @@
 |Soul Reaper|130%|130.4|130|131|674|
 |Melee|8-12|100.5|99|102|674|
 |Blood Plague|166|303.6|303|304|674|
-|Plague Strike|392+100%|412.8|411|414|674|
+|Plague Strike|466+100%|412.8|411|414|674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
@@ -35,7 +35,7 @@ https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-don
 |Soul Reaper|130%|2324.9|2323|2326|12780|
 |Melee|8-12|1788.3|1787|1790|12780|
 |Blood Plague|166|2216.1|2216|2217|12780|
-|Plague Strike|392+100%|2270.4|2268|2271|12780|
+|Plague Strike|466+100%|2270.4|2268|2271|12780|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
@@ -54,8 +54,8 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 |Obliterate Off-hand|250%|141|142.9|145|741|16%|
 |Frost Fever|140|328|328.4|329|741|16%|
 |Blood Plague|166|314|314.1|315|741|16%|
-|Plague Strike|392+100%|404|405.4|406|741|16%|
-|Plague Strike Off-hand|392+100%|202|202.5|203|741|16%|
+|Plague Strike|466+100%|404|405.4|406|741|16%|
+|Plague Strike Off-hand|466+100%|202|202.5|203|741|16%|
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
@@ -74,8 +74,8 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-d
 |Obliterate Off-hand|250%|8221|10118.4|11904|18432|16%|
 |Frost Fever|140|3570|3570.8|3571|18432|16%|
 |Blood Plague|166|3109|3109.3|3110|18432|16%|
-|Plague Strike|392+100%|5728|6458.0|7394|18432|16%|
-|Plague Strike Off-hand|392+100%|2828|3342.6|3998|18432|16%|
+|Plague Strike|466+100%|5728|6458.0|7394|18432|16%|
+|Plague Strike Off-hand|466+100%|2828|3342.6|3998|18432|16%|
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
@@ -91,12 +91,12 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 |---|---|---|---|---|---|---|
 |Death Coil|954|1621.7|1621|1622|822|20%|
 |Blood Boil|3249|4825.4|4447|5192|822|20%|
-|Scourge Strike|503+135%|703.3|701|705|822|20%|
+|Scourge Strike|597+135%|703.3|701|705|822|20%|
 |Blood Plague|166|627.8|627|628|822|20%|
 |Frost Fever|140|473.5|473|474|822|20%|
 |Festering Strike|454+200%|966.9|965|969|822|20%|
 |Death and Decay|26|94.3|94|95|822|20%|
-|Plague Strike|392+100%|450.5|435|454|822|20%|
+|Plague Strike|466+100%|450.5|435|454|822|20%|
 |Melee|8-12|121|120|123|822|20%|
 |   |   |   |   |   |822|20%|
 |   |   |   |   |   |822|20%|
@@ -110,12 +110,12 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 |---|---|---|---|---|---|---|
 |Death Coil|954|11701.6|11701|11702|10918|20%|
 |Blood Boil|3249|6956.8|6456|7312|10918|20%|
-|Scourge Strike|503+135%|4087|4085|4089|10918|20%|
+|Scourge Strike|597+135%|4087|4085|4089|10918|20%|
 |Blood Plague|166|5585.1|5585|5586|10918|20%|
 |Frost Fever|140|4604.9|4604|4605|10918|20%|
 |Festering Strike|454+200%|5980|5978|5982|10918|20%|
 |Death and Decay|26|1349.4|1349|1350|10918|20%|
-|Plague Strike|392+100%|3059.2|3058|3061|10918|20%|
+|Plague Strike|466+100%|3059.2|3058|3061|10918|20%|
 |Soul Reaper|130%|3119.6|3118|3121|10918|20%|
 |Melee|8-12|2399.5|2398|2401|10918|20%|
 |   |   |   |   |   |10918|20%|
