@@ -68,7 +68,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 |Festering Strike|   |966.9|965|969|822|20%|
 |Death and Decay|   |94.3|94|95|822|20%|
 |Plague Strike|   |450.5|435|454|822|20%|
-|   |   |   |   |   |822|20%|
+|Melee|   |121|120|123|822|20%|
 |   |   |   |   |   |822|20%|
 |   |   |   |   |   |822|20%|
 |   |   |   |   |   |822|20%|
