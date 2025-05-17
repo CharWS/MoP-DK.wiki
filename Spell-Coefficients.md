@@ -19,15 +19,15 @@
 ## Naked
 |Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |  741 | 16.00  |
-|Frost Strike Off-hand|   |   |   |   |  741 |  16.00 |
-|Howling Blast|   |   |   |   | 741  | 16.00  |
-|Obliterate|   |   |   |   |  741 | 16.00  |
-|Obliterate Off-hand|   |   |   |   | 741  | 16.00  |
-|Frost Fever|   |   |   |   |  741 |  16.00 |
-|Blood Plague|   |   |   |   |  741 | 16.00  |
-|Plague Strike|   |   |   |   |  741 | 16.00  |
-|Plague Strike Off-hand|   |   |   |   |  741 | 16.00  |
+|Frost Strike|   |   |   |   |   | 16.00  |
+|Frost Strike Off-hand|   |   |   |   |   |  16.00 |
+|Howling Blast|   |   |   |   |   | 16.00  |
+|Obliterate|   |   |   |   |   | 16.00  |
+|Obliterate Off-hand|   |   |   |   |   | 16.00  |
+|Frost Fever|   |   |   |   |   |  16.00 |
+|Blood Plague|   |   |   |   |   | 16.00  |
+|Plague Strike|   |   |   |   |   | 16.00  |
+|Plague Strike Off-hand|   |   |   |   |   | 16.00  |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
@@ -76,3 +76,19 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 
 https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24%23244F4B%24auras-gained%24-1%240.0.0.Any%243538154.0.0.DeathKnight%24true%240.0.0.Any%24true%2457330%24false%24true&type=damage-done&source=2
 ![naked unholy](https://github.com/user-attachments/assets/71a77708-5963-43fc-8884-96767bedb74c)
+## Gear Test
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
+|---|---|---|---|---|---|---|
+|Death Coil|   |11701.6|11701|11702|20%|
+|Blood Boil|   |6956.8|6456|7312|10918|20%|
+|Scourge Strike|   |4087|4085|4089|10918|20%|
+|Blood Plague|   ||10918|20%|
+|Frost Fever|   |4|10918|20%|
+|Festering Strike|   |5980|5978|5982|10918|20%|
+|Death and Decay|   |1349.4|1349|1350|10918|20%|
+|Plague Strike|   ||10918|20%|
+|Soul Reaper|   |3119.6|3118|3121|10918|20%|
+|Melee|   |2399.5|2398|2401|10918|20%|
+|   |   |   |   |   |10918|20%|
+|   |   |   |   |   |10918|20%|
+|   |   |   |   |   |10918|20%|
