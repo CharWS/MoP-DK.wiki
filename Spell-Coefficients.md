@@ -53,18 +53,21 @@
 
 
 # Unholy
-|Spell Name|Base Dmg|Naked Dmg|With Gear Dmg|Attack Power Difference|Coefficient|
-|---|---|---|---|---|---|
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+## Naked Test
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
+|---|---|---|---|---|---|---|
+|Death Coil|   |1621.7|1621|1622|822|20%|
+|Blood Boil|   |4825.4|4447|5192|822|20%|
+|Scourge Strike|   |703.3|701|705|822|20%|
+|Blood Plague|   |627.8|627|628|822|20%|
+|Frost Fever|   |473.5|473|474|822|20%|
+|Festering Strike|   |966.9|965|969|822|20%|
+|Death and Decay|   |94.3|94|95|822|20%|
+|Plague Strike|   |450.5|435|454|822|20%|
+|   |   |   |   |   |822|20%|
+|   |   |   |   |   |822|20%|
+|   |   |   |   |   |822|20%|
+|   |   |   |   |   |822|20%|
+|   |   |   |   |   |822|20%|
+https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24%23244F4B%24auras-gained%24-1%240.0.0.Any%243538154.0.0.DeathKnight%24true%240.0.0.Any%24true%2457330%24false%24true&type=damage-done&source=2
+![naked unholy](https://github.com/user-attachments/assets/71a77708-5963-43fc-8884-96767bedb74c)
