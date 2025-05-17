@@ -19,15 +19,15 @@
 ## Naked
 |Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |   | 16.00  |
-|Frost Strike Off-hand|   |   |   |   |   |  16.00 |
-|Howling Blast|   |   |   |   |   | 16.00  |
-|Obliterate|   |   |   |   |   | 16.00  |
-|Obliterate Off-hand|   |   |   |   |   | 16.00  |
-|Frost Fever|   |   |   |   |   |  16.00 |
-|Blood Plague|   |   |   |   |   | 16.00  |
-|Plague Strike|   |   |   |   |   | 16.00  |
-|Plague Strike Off-hand|   |   |   |   |   | 16.00  |
+|Frost Strike|   |   |   |   |  741 | 16.00  |
+|Frost Strike Off-hand|   |   |   |   |  741 |  16.00 |
+|Howling Blast|   |   |   |   | 741  | 16.00  |
+|Obliterate|   |   |   |   |  741 | 16.00  |
+|Obliterate Off-hand|   |   |   |   | 741  | 16.00  |
+|Frost Fever|   |   |   |   |  741 |  16.00 |
+|Blood Plague|   |   |   |   |  741 | 16.00  |
+|Plague Strike|   |   |   |   |  741 | 16.00  |
+|Plague Strike Off-hand|   |   |   |   |  741 | 16.00  |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
