@@ -8,12 +8,12 @@
 |Blood Boil|3249|4297.1|3919|4746|674|
 |Death Strike|420|1125.9|1123|1129|674|
 |Rune Strike|   |307.3|305|310|674|
-|Heart Strike|   |487.6|486|489|674|
+|Heart Strike|459|487.6|486|489|674|
 |Death and Decay|26|69.1|69|70|674|
 |Soul Reaper|   |130.4|130|131|674|
 |Melee|   |100.5|99|102|674|
 |Blood Plague|166|303.6|303|304|674|
-|Plague Strike|   |412.8|411|414|674|
+|Plague Strike|392|412.8|411|414|674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
@@ -30,12 +30,12 @@ https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-don
 |Blood Boil|3249|5713.6|5414|6026|12780|
 |Death Strike|420|5933.7|5931|5937|12780|
 |Rune Strike|   |5596.2|5593|5599|12780|
-|Heart Strike|   |2436.9|2436|2438|12780|
+|Heart Strike|459|2436.9|2436|2438|12780|
 |Death and Decay|26|843.9|843|844|12780|
 |Soul Reaper|   |2324.9|2323|2326|12780|
 |Melee|   |1788.3|1787|1790|12780|
 |Blood Plague|166|2216.1|2216|2217|12780|
-|Plague Strike|   |2270.4|2268|2271|12780|
+|Plague Strike|392|2270.4|2268|2271|12780|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
