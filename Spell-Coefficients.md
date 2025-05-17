@@ -79,7 +79,7 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 ## Gear Test
 |Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Death Coil|   |11701.6|11701|11702|20%|
+|Death Coil|   |11701.6|11701|11702|10918|20%|
 |Blood Boil|   |6956.8|6456|7312|10918|20%|
 |Scourge Strike|   |4087|4085|4089|10918|20%|
 |Blood Plague|   |5585.1|5585|5586|10918|20%|
