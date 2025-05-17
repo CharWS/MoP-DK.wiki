@@ -82,11 +82,11 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 |Death Coil|   |11701.6|11701|11702|20%|
 |Blood Boil|   |6956.8|6456|7312|10918|20%|
 |Scourge Strike|   |4087|4085|4089|10918|20%|
-|Blood Plague|   ||10918|20%|
-|Frost Fever|   |4|10918|20%|
+|Blood Plague|   |5585.1|5585|5586|10918|20%|
+|Frost Fever|   |4604.9|4604|4605|10918|20%|
 |Festering Strike|   |5980|5978|5982|10918|20%|
 |Death and Decay|   |1349.4|1349|1350|10918|20%|
-|Plague Strike|   ||10918|20%|
+|Plague Strike|   |3059.2|3058|3061|10918|20%|
 |Soul Reaper|   |3119.6|3118|3121|10918|20%|
 |Melee|   |2399.5|2398|2401|10918|20%|
 |   |   |   |   |   |10918|20%|
