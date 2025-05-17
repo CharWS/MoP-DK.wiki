@@ -36,23 +36,23 @@
 ![image](https://github.com/user-attachments/assets/4fef9fca-b171-47f8-8234-98cccc6d76d8)
 
 ## With Gear
-|Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
+|Spell Name|Base Dmg|Gear Avg|Gear Min|Gear Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |  16756 | 16.00  |
-|Frost Strike Off-hand|   |   |   |   | 16756  | 16.00  |
-|Howling Blast|   |   |   |   |  16756 | 16.00  |
-|Obliterate|   |   |   |   |  16756 |  16.00 |
-|Obliterate Off-hand|   |   |   |   | 16756  | 16.00  |
-|Frost Fever|   |   |   |   | 16756  |  16.00 |
-|Blood Plague|   |   |   |   |  16756 | 16.00  |
-|Plague Strike|   |   |   |   | 16756  |  16.00 |
-|Plague Strike Off-hand|   |   |   |   |  16756 |  16.00 |
+|Frost Strike|   |   |   |   |  18432 | 16.00  |
+|Frost Strike Off-hand|   |   |   |   | 18432  | 16.00  |
+|Howling Blast|   |   |   |   |  18432 | 16.00  |
+|Obliterate|   |   |   |   |  18432 |  16.00 |
+|Obliterate Off-hand|   |   |   |   | 18432  | 16.00  |
+|Frost Fever|   |   |   |   | 18432  |  16.00 |
+|Blood Plague|   |   |   |   |  18432 | 16.00  |
+|Plague Strike|   |   |   |   | 18432  |  16.00 |
+|Plague Strike Off-hand|   |   |   |   |  18432 |  16.00 |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
-
-![image](https://github.com/user-attachments/assets/40de5589-2f6f-47e4-a1df-968974e8eff3)
+https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-done&source=7&start=4284934&end=4623349
+![image](https://github.com/user-attachments/assets/7a1bd4da-6c41-47b0-ba8c-48808011c4fb)
 
 
 # Unholy
