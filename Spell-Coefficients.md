@@ -1,19 +1,24 @@
 # Blood
-|Spell Name|Base Dmg|Naked Dmg|With Gear Dmg|Attack Power Difference|Coefficient|
+## Naked
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|
 |---|---|---|---|---|---|
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+|DRW Melee|   |1830.4|1296|2542|674|
+|Blood Parasite|   |480.5|480|481|674|
+|Blood Boil|   |4297.1|3919|4746|674|
+|Death Strike|   |1125.9|1123|1129|674|
+|Rune Strike|   |307.3|305|310|674|
+|Heart Strike|   |487.6|486|489|674|
+|Death and Decay|   |69.1|69|70|674|
+|Soul Reaper|   |130.4|130|131|674|
+|Melee|   |100.5|99|102|674|
+|Blood Plague|   |303.6|303|304|674|
+|Plague Strike|   |412.8|411|414|674|
+|   |   |   |   |   |674|
+|   |   |   |   |   |674|
+|   |   |   |   |   |674|
+
+https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-done&source=2
+![naked blood](https://github.com/user-attachments/assets/787318dd-9a98-4208-bbf8-6d3cbc69f749)
 
 # Frost
 ## Naked
