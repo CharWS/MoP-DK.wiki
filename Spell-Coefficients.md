@@ -49,7 +49,8 @@
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
-![image](https://github.com/user-attachments/assets/e34af06d-7381-4de7-88bd-a38f0209b9e1)
+![image](https://github.com/user-attachments/assets/9045d085-723d-4a6b-8c46-5649ca323abf)
+
 
 # Unholy
 |Spell Name|Base Dmg|Naked Dmg|With Gear Dmg|Attack Power Difference|Coefficient|
