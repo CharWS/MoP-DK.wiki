@@ -89,14 +89,14 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 ## Naked Test
 |Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Death Coil|   |1621.7|1621|1622|822|20%|
+|Death Coil|954|1621.7|1621|1622|822|20%|
 |Blood Boil|3249|4825.4|4447|5192|822|20%|
-|Scourge Strike|   |703.3|701|705|822|20%|
+|Scourge Strike|503|703.3|701|705|822|20%|
 |Blood Plague|166|627.8|627|628|822|20%|
-|Frost Fever|   |473.5|473|474|822|20%|
-|Festering Strike|   |966.9|965|969|822|20%|
-|Death and Decay|   |94.3|94|95|822|20%|
-|Plague Strike|   |450.5|435|454|822|20%|
+|Frost Fever|140|473.5|473|474|822|20%|
+|Festering Strike|454|966.9|965|969|822|20%|
+|Death and Decay|26|94.3|94|95|822|20%|
+|Plague Strike|392|450.5|435|454|822|20%|
 |Melee|8-12|121|120|123|822|20%|
 |   |   |   |   |   |822|20%|
 |   |   |   |   |   |822|20%|
@@ -108,14 +108,14 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 ## Gear Test
 |Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Death Coil|   |11701.6|11701|11702|10918|20%|
+|Death Coil|954|11701.6|11701|11702|10918|20%|
 |Blood Boil|3249|6956.8|6456|7312|10918|20%|
-|Scourge Strike|   |4087|4085|4089|10918|20%|
+|Scourge Strike|503|4087|4085|4089|10918|20%|
 |Blood Plague|166|5585.1|5585|5586|10918|20%|
-|Frost Fever|   |4604.9|4604|4605|10918|20%|
-|Festering Strike|   |5980|5978|5982|10918|20%|
-|Death and Decay|   |1349.4|1349|1350|10918|20%|
-|Plague Strike|   |3059.2|3058|3061|10918|20%|
+|Frost Fever|140|4604.9|4604|4605|10918|20%|
+|Festering Strike|454|5980|5978|5982|10918|20%|
+|Death and Decay|26|1349.4|1349|1350|10918|20%|
+|Plague Strike|392|3059.2|3058|3061|10918|20%|
 |Soul Reaper|   |3119.6|3118|3121|10918|20%|
 |Melee|8-12|2399.5|2398|2401|10918|20%|
 |   |   |   |   |   |10918|20%|
