@@ -1,11 +1,11 @@
-#Summon Gargoyle
+# Summon Gargoyle
 
-#Raise Dead (pet)
+# Raise Dead (pet)
 
-#Raise Dead (guardian)
+# Raise Dead (guardian)
 
-#Army of the Dead
+# Army of the Dead
 
-#Blood Parasite
+# Blood Parasite
 
-#Dancing Rune Weapon
+# Dancing Rune Weapon
