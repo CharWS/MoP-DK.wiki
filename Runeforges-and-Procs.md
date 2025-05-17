@@ -11,3 +11,8 @@
 ## Swordbreaking
 ## Spellshattering
 ## Spellbreaking
+
+# Procs
+## Killing Machine
+## Sudden Doom
+## Crimson Scourge
