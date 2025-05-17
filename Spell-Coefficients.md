@@ -38,15 +38,15 @@
 ## With Gear
 |Spell Name|Base Dmg|Gear Avg|Gear Min|Gear Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |  18432 | 16.00  |
-|Frost Strike Off-hand|   |   |   |   | 18432  | 16.00  |
-|Howling Blast|   |   |   |   |  18432 | 16.00  |
-|Obliterate|   |   |   |   |  18432 |  16.00 |
-|Obliterate Off-hand|   |   |   |   | 18432  | 16.00  |
-|Frost Fever|   |   |   |   | 18432  |  16.00 |
-|Blood Plague|   |   |   |   |  18432 | 16.00  |
-|Plague Strike|   |   |   |   | 18432  |  16.00 |
-|Plague Strike Off-hand|   |   |   |   |  18432 |  16.00 |
+|Frost Strike|   |  15604 |  19350.7 |  22746 |  18432 | 16.00  |
+|Frost Strike Off-hand|   | 7810  |  9469.4 |  11096 | 18432  | 16.00  |
+|Howling Blast|   | 18795  |  18795.5 |  18796 |  18432 | 16.00  |
+|Obliterate|   |  16382 |  19240.8 | 21594  |  18432 |  16.00 |
+|Obliterate Off-hand|   | 8221  |  10118.4 | 11904  | 18432  | 16.00  |
+|Frost Fever|   |  3570 |  3570.8 |  3571 | 18432  |  16.00 |
+|Blood Plague|   | 3109  | 3109.3  |  3110 |  18432 | 16.00  |
+|Plague Strike|   | 5728  |  6458.0 |  7394 | 18432  |  16.00 |
+|Plague Strike Off-hand|   |  2828 |  3342.6 |  3998 |  18432 |  16.00 |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
