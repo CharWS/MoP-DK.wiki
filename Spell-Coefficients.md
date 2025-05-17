@@ -48,7 +48,7 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 |Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
 |Frost Strike|115%|264|268.6|272|741|16.00|
-|Frost Strike Off-hand|115%|133|135.1|138|74|16.00|
+|Frost Strike Off-hand|115%|133|135.1|138|741|16.00|
 |Howling Blast|   |1393|1394.0|1394|741|16.00|
 |Obliterate|250%|280|284.3|287|741|16.00|
 |Obliterate Off-hand|250%|141|142.9|145|741|16.00|
@@ -67,15 +67,15 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-d
 ## With Gear
 |Spell Name|Base Dmg|Gear Avg|Gear Min|Gear Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|115%|  15604 |  19350.7 |  22746 |  18432 | 16.00  |
-|Frost Strike Off-hand|115%| 7810  |  9469.4 |  11096 | 18432  | 16.00  |
-|Howling Blast|   | 18795  |  18795.5 |  18796 |  18432 | 16.00  |
-|Obliterate|250%|  16382 |  19240.8 | 21594  |  18432 |  16.00 |
-|Obliterate Off-hand|250%| 8221  |  10118.4 | 11904  | 18432  | 16.00  |
-|Frost Fever|140|  3570 |  3570.8 |  3571 | 18432  |  16.00 |
-|Blood Plague|166| 3109  | 3109.3  |  3110 |  18432 | 16.00  |
-|Plague Strike|392+100%| 5728  |  6458.0 |  7394 | 18432  |  16.00 |
-|Plague Strike Off-hand|392+100%|  2828 |  3342.6 |  3998 |  18432 |  16.00 |
+|Frost Strike|115%|15604|19350.7|22746|18432|16.00|
+|Frost Strike Off-hand|115%|7810|9469.4|11096|18432|16.00|
+|Howling Blast|   |18795|18795.5|18796|18432|16.00|
+|Obliterate|250%|16382|19240.8|21594|18432|16.00|
+|Obliterate Off-hand|250%|8221|10118.4|11904|18432|16.00|
+|Frost Fever|140|3570|3570.8|3571|18432|16.00|
+|Blood Plague|166|3109|3109.3|3110|18432|16.00|
+|Plague Strike|392+100%|5728|6458.0|7394|18432|16.00|
+|Plague Strike Off-hand|392+100%|2828|3342.6|3998|18432|16.00|
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
