@@ -1,11 +1,14 @@
-# Summon Gargoyle
+# Blood
+## Army of the Dead
+## Raise Dead (guardian)
+## Bloodworm
+## Dancing Rune Weapon
 
-# Raise Dead (pet)
+# Frost
+## Army of the Dead
+## Raise Dead (guardian)
 
-# Raise Dead (guardian)
-
-# Army of the Dead
-
-# Blood Parasite
-
-# Dancing Rune Weapon
+# Unholy
+## Army of the Dead
+## Raise Dead (pet)
+## Summon Gargoyle
