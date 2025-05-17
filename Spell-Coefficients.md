@@ -32,6 +32,7 @@
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
+
 ![image](https://github.com/user-attachments/assets/4fef9fca-b171-47f8-8234-98cccc6d76d8)
 
 ## With Gear
@@ -49,6 +50,7 @@
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
+
 ![image](https://github.com/user-attachments/assets/9045d085-723d-4a6b-8c46-5649ca323abf)
 
 
