@@ -47,15 +47,15 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 ## Naked
 |Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|   |   |   |   |   | 16.00  |
-|Frost Strike Off-hand|   |   |   |   |   |  16.00 |
-|Howling Blast|   |   |   |   |   | 16.00  |
-|Obliterate|   |   |   |   |   | 16.00  |
-|Obliterate Off-hand|   |   |   |   |   | 16.00  |
-|Frost Fever|   |   |   |   |   |  16.00 |
-|Blood Plague|   |   |   |   |   | 16.00  |
-|Plague Strike|   |   |   |   |   | 16.00  |
-|Plague Strike Off-hand|   |   |   |   |   | 16.00  |
+|Frost Strike|   | 264  | 268.6  |  272 | 741  | 16.00  |
+|Frost Strike Off-hand|   | 133  | 135.1  | 138  |  741 |  16.00 |
+|Howling Blast|   |  1393 | 1394.0  | 1394  |  741 | 16.00  |
+|Obliterate|   | 280  |  284.3 | 287  |  741 | 16.00  |
+|Obliterate Off-hand|   | 141  | 142.9  |  145 |  741 | 16.00  |
+|Frost Fever|   | 328  |  328.4 |  329 |  741 |  16.00 |
+|Blood Plague|   | 314  | 314.1  | 315  |  741 | 16.00  |
+|Plague Strike|   | 404  |  405.4 | 406  |  741 | 16.00  |
+|Plague Strike Off-hand|   | 202  | 202.5  | 203  |  741 | 16.00  |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
