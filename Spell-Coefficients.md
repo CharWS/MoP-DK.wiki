@@ -33,6 +33,7 @@
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 
+https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-done&source=7
 ![image](https://github.com/user-attachments/assets/b8b976b6-2e8c-46c2-a710-98fd226c4361)
 
 ## With Gear
