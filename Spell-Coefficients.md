@@ -33,7 +33,7 @@
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 
-![image](https://github.com/user-attachments/assets/4fef9fca-b171-47f8-8234-98cccc6d76d8)
+![image](https://github.com/user-attachments/assets/b8b976b6-2e8c-46c2-a710-98fd226c4361)
 
 ## With Gear
 |Spell Name|Base Dmg|Gear Avg|Gear Min|Gear Max|Attack Power|Mastery|
