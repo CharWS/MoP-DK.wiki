@@ -7,7 +7,7 @@
 |Blood Parasite|   |480.5|480|481|674|
 |Blood Boil|3249|4297.1|3919|4746|674|
 |Death Strike|499+185%|1125.9|1123|1129|674|
-|Rune Strike|x+300%|307.3|305|310|674|
+|Rune Strike|300%|307.3|305|310|674|0.1|
 |Heart Strike|459|487.6|486|489|674|
 |Death and Decay|26|69.1|69|70|674|
 |Soul Reaper|130%|130.4|130|131|674|
@@ -29,7 +29,7 @@ https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-don
 |Blood Parasite|   |1099.3|1099|1100|12780|
 |Blood Boil|3249|5713.6|5414|6026|12780|
 |Death Strike|499+185%|5933.7|5931|5937|12780|
-|Rune Strike|x+300%|5596.2|5593|5599|12780|
+|Rune Strike|300%|5596.2|5593|5599|12780|0.1|
 |Heart Strike|459|2436.9|2436|2438|12780|
 |Death and Decay|26|843.9|843|844|12780|
 |Soul Reaper|130%|2324.9|2323|2326|12780|
