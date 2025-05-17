@@ -45,7 +45,7 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 
 # Frost
 ## Naked
-|Spell Name|Base Dmg|Naked Avg|Naked Min|Naked Max|Attack Power|Mastery|
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
 |Frost Strike|115%|264|268.6|272|741|16%|
 |Frost Strike Off-hand|115%|133|135.1|138|741|16%|
@@ -65,7 +65,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-d
 ![image](https://github.com/user-attachments/assets/b8b976b6-2e8c-46c2-a710-98fd226c4361)
 
 ## With Gear
-|Spell Name|Base Dmg|Gear Avg|Gear Min|Gear Max|Attack Power|Mastery|
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
 |Frost Strike|115%|15604|19350.7|22746|18432|16%|
 |Frost Strike Off-hand|115%|7810|9469.4|11096|18432|16%|
