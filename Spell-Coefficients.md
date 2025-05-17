@@ -12,7 +12,7 @@
 |Death and Decay|   |69.1|69|70|674|
 |Soul Reaper|   |130.4|130|131|674|
 |Melee|   |100.5|99|102|674|
-|Blood Plague|   |303.6|303|304|674|
+|Blood Plague|166|303.6|303|304|674|
 |Plague Strike|   |412.8|411|414|674|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
@@ -34,7 +34,7 @@ https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-don
 |Death and Decay|   |843.9|843|844|12780|
 |Soul Reaper|   |2324.9|2323|2326|12780|
 |Melee|   |1788.3|1787|1790|12780|
-|Blood Plague|   |2216.1|2216|2217|12780|
+|Blood Plague|166|2216.1|2216|2217|12780|
 |Plague Strike|   |2270.4|2268|2271|12780|
 |   |   |   |   |   |674|
 |   |   |   |   |   |674|
@@ -92,7 +92,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 |Death Coil|   |1621.7|1621|1622|822|20%|
 |Blood Boil|3249|4825.4|4447|5192|822|20%|
 |Scourge Strike|   |703.3|701|705|822|20%|
-|Blood Plague|   |627.8|627|628|822|20%|
+|Blood Plague|166|627.8|627|628|822|20%|
 |Frost Fever|   |473.5|473|474|822|20%|
 |Festering Strike|   |966.9|965|969|822|20%|
 |Death and Decay|   |94.3|94|95|822|20%|
@@ -111,7 +111,7 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 |Death Coil|   |11701.6|11701|11702|10918|20%|
 |Blood Boil|3249|6956.8|6456|7312|10918|20%|
 |Scourge Strike|   |4087|4085|4089|10918|20%|
-|Blood Plague|   |5585.1|5585|5586|10918|20%|
+|Blood Plague|166|5585.1|5585|5586|10918|20%|
 |Frost Fever|   |4604.9|4604|4605|10918|20%|
 |Festering Strike|   |5980|5978|5982|10918|20%|
 |Death and Decay|   |1349.4|1349|1350|10918|20%|
