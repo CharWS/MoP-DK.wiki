@@ -3,6 +3,7 @@
 |Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|
 |---|---|---|---|---|---|
 |DRW Melee|   |1830.4|1296|2542|674|
+|DRW Blood Plague|   |309.5|309|310|674|
 |Blood Parasite|   |480.5|480|481|674|
 |Blood Boil|   |4297.1|3919|4746|674|
 |Death Strike|   |1125.9|1123|1129|674|
@@ -24,6 +25,7 @@ https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-don
 |Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|
 |---|---|---|---|---|---|
 |DRW Melee|   |2301|2301|2301|12780|
+|DRW Blood Plague|   |2260.7|2260|2261|12780|
 |Blood Parasite|   |1099.3|1099|1100|12780|
 |Blood Boil|   |5713.6|5414|6026|12780|
 |Death Strike|   |5933.7|5931|5937|12780|
