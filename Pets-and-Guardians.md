@@ -31,7 +31,7 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 ## Raise Dead (pet)
 
 |Pet AP|DPS from AP|Pet DPS|Pet Dmg Range|Atk Speed|
-|---|---|---|---|
+|---|---|---|---|---|
 |822|58.7|734.5|1112-1113|1.52|
 |7024|501.7|1241|1835-1836|1.48|
 |19872|1419|2292|3333-3334|1.45|
