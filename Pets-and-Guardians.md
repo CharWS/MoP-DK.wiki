@@ -29,7 +29,7 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 # Unholy
 ## Army of the Dead
 ## Raise Dead (pet)
-
+Orc
 |Pet AP|DPS from AP|Dmg from AP|Pet DPS|Pet Dmg Range|Atk Speed|
 |---|---|---|---|---|---|
 |822|58.7|38.61|734.5|1112-1113|1.52|
