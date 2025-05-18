@@ -1,11 +1,13 @@
 # Blood
 ## Army of the Dead
+
 |Avg Hit|Min Hit|Max Hit|AP|
 |---|---|---|---|
 |445.4|443|446|674|
 |1018.7|999|1020|12780|
 
 ## Raise Dead (guardian)
+
 |Avg Hit|Min Hit|Max Hit|AP|
 |---|---|---|---|
 |712.7|712|713|674|
