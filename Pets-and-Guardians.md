@@ -1,6 +1,12 @@
 # Blood
 ## Army of the Dead
 ## Raise Dead (guardian)
+https://www.warcraftlogs.com/reports/p6aWBCwgzfj3TRXQ?fight=last&type=damage-done&source=3
+![unspecc naked](https://github.com/user-attachments/assets/f9fb9a69-f205-4df1-9389-7e6051a4e317)
+
+https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-done&source=3
+![unspecc gear](https://github.com/user-attachments/assets/52b28f51-213e-4399-8a7a-70a253c6391e)
+
 ## Bloodworm
 ## Dancing Rune Weapon
 
