@@ -30,11 +30,11 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 ## Army of the Dead
 ## Raise Dead (pet)
 
-|Pet AP|DPS from AP|Pet DPS|Pet Dmg Range|Atk Speed|
-|---|---|---|---|---|
-|822|58.7|734.5|1112-1113|1.52|
-|7024|501.7|1241|1835-1836|1.48|
-|19872|1419|2292|3333-3334|1.45|
-|26374|1883|2855|4091-4092|1.43|
+|Pet AP|DPS from AP|Dmg from AP|Pet DPS|Pet Dmg Range|Atk Speed|
+|---|---|---|---|---|---|
+|822|58.7|89.224|734.5|1112-1113|1.52|
+|7024|501.7|742.516|1241|1835-1836|1.48|
+|19872|1419|2057.55|2292|3333-3334|1.45|
+|26374|1883|2692.69|2855|4091-4092|1.43|
 
 ## Summon Gargoyle
