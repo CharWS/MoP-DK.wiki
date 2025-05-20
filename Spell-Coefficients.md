@@ -1,85 +1,81 @@
 # Blood
 ## Naked
-|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|
-|---|---|---|---|---|---|
-|DRW Melee|   |1830.4|1296|2542|674|
-|DRW Blood Plague|   |309.5|309|310|674|
-|Blood Parasite|   |480.5|480|481|674|
-|Blood Boil|3249|4297.1|3919|4746|674|
-|Death Strike|499+185%|1125.9|1123|1129|674|
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Coeff|
+|---|---|---|---|---|---|---|
+|DRW Melee|   |1830.4|1296|2542|674|   |
+|DRW Blood Plague|   |309.5|309|310|674|   |
+|Blood Parasite|   |480.5|480|481|674|   |
+|Blood Boil|3249|4297.1|3919|4746|674|   |
+|Death Strike|499+185%|1125.9|1123|1129|674|   |
 |Rune Strike|300%|307.3|305|310|674|0.1|
-|Heart Strike|459|487.6|486|489|674|
-|Death and Decay|26|69.1|69|70|674|
-|Soul Reaper|130%|130.4|130|131|674|
-|Melee|8-12|100.5|99|102|674|
-|Blood Plague|166|303.6|303|304|674|
-|Plague Strike|466+100%|412.8|411|414|674|
-|Death Coil|   |1275.5|1275|1276|674|
-|   |   |   |   |   |674|
-|   |   |   |   |   |674|
+|Heart Strike|459|487.6|486|489|674|   |
+|Death and Decay|26|69.1|69|70|674|   |
+|Soul Reaper|130%|130.4|130|131|674|   |
+|Melee|8-12|100.5|99|102|674|   |
+|Blood Plague|166|303.6|303|304|674|   |
+|Plague Strike|466+100%|412.8|411|414|674|   |
+|Death Coil|   |1275.5|1275|1276|674|   |
+|   |   |   |   |   |674|   |
+
 
 https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-done&source=2
 ![naked blood](https://github.com/user-attachments/assets/787318dd-9a98-4208-bbf8-6d3cbc69f749)
 
 ## Geared
-|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|
-|---|---|---|---|---|---|
-|DRW Melee|   |2301|2301|2301|12780|
-|DRW Blood Plague|   |2260.7|2260|2261|12780|
-|Blood Parasite|   |1099.3|1099|1100|12780|
-|Blood Boil|3249|5713.6|5414|6026|12780|
-|Death Strike|499+185%|5933.7|5931|5937|12780|
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Coeff|
+|---|---|---|---|---|---|---|
+|DRW Melee|   |2301|2301|2301|12780|   |
+|DRW Blood Plague|   |2260.7|2260|2261|12780|   |
+|Blood Parasite|   |1099.3|1099|1100|12780|   |
+|Blood Boil|3249|5713.6|5414|6026|12780|   |
+|Death Strike|499+185%|5933.7|5931|5937|12780|   |
 |Rune Strike|300%|5596.2|5593|5599|12780|0.1|
-|Heart Strike|459|2436.9|2436|2438|12780|
-|Death and Decay|26|843.9|843|844|12780|
-|Soul Reaper|130%|2324.9|2323|2326|12780|
-|Melee|8-12|1788.3|1787|1790|12780|
-|Blood Plague|166|2216.1|2216|2217|12780|
-|Plague Strike|466+100%|2270.4|2268|2271|12780|
-|Death Coil|   |7498|7498|7498|674|
-|   |   |   |   |   |674|
-|   |   |   |   |   |674|
+|Heart Strike|459|2436.9|2436|2438|12780|   |
+|Death and Decay|26|843.9|843|844|12780|   |
+|Soul Reaper|130%|2324.9|2323|2326|12780|   |
+|Melee|8-12|1788.3|1787|1790|12780|   |
+|Blood Plague|166|2216.1|2216|2217|12780|   |
+|Plague Strike|466+100%|2270.4|2268|2271|12780|   |
+|Death Coil|   |7498|7498|7498|12780|   |
+|   |   |   |   |   |12780|   |
+
 
 https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-done&source=2
 ![gear blood](https://github.com/user-attachments/assets/fc393eeb-3d34-4fa9-904b-d90c5b9879b7)
 
 # Frost
 ## Naked
-|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
-|---|---|---|---|---|---|---|
-|Frost Strike|115%|286.6|264|272|741|16%|
-|Frost Strike Off-hand|115%|135.1|133|138|741|16%|
-|Howling Blast|573+0.848|1394|1393|1394|741|16%|
-|Obliterate|250%|284.3|284|287|741|16%|
-|Obliterate Off-hand|250%|142.9|141|145|741|16%|
-|Frost Fever|166+0.158|328.4|328|329|741|16%|
-|Blood Plague|166|314.1|314|315|741|16%|
-|Plague Strike|466+100%|405.4|404|406|741|16%|
-|Plague Strike Off-hand|466+100%|202.5|202|203|741|16%|
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|Coeff|
+|---|---|---|---|---|---|---|---|
+|Frost Strike|115%|286.6|264|272|741|16%|   |
+|Frost Strike Off-hand|115%|135.1|133|138|741|16%|   |
+|Howling Blast|573|1394|1393|1394|741|16%|0.848|
+|Obliterate|250%|284.3|284|287|741|16%|   |
+|Obliterate Off-hand|250%|142.9|141|145|741|16%|   |
+|Frost Fever|166|328.4|328|329|741|16%|0.158|
+|Blood Plague|166|314.1|314|315|741|16%|0.158|
+|Plague Strike|466+100%|405.4|404|406|741|16%|   |
+|Plague Strike Off-hand|466+100%|202.5|202|203|741|16%|   |
+|   |   |   |   |   |   |   |   |
+
 
 https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-done&source=7
 ![image](https://github.com/user-attachments/assets/b8b976b6-2e8c-46c2-a710-98fd226c4361)
 
 ## With Gear
-|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
-|---|---|---|---|---|---|---|
-|Frost Strike|115%|15604|19350.7|22746|18432|16%|
-|Frost Strike Off-hand|115%|7810|9469.4|11096|18432|16%|
-|Howling Blast|573+0.848|18795.5|18795|18796|18432|16%|
-|Obliterate|250%|16382|19240.8|21594|18432|16%|
-|Obliterate Off-hand|250%|8221|10118.4|11904|18432|16%|
-|Frost Fever|166+0.158|3570|3570.8|3571|18432|16%|
-|Blood Plague|166|3109|3109.3|3110|18432|16%|
-|Plague Strike|466+100%|5728|6458.0|7394|18432|16%|
-|Plague Strike Off-hand|466+100%|2828|3342.6|3998|18432|16%|
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
+|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|Coeff|
+|---|---|---|---|---|---|---|---|
+|Frost Strike|115%|15604|19350.7|22746|18432|16%|   |
+|Frost Strike Off-hand|115%|7810|9469.4|11096|18432|16%|   |
+|Howling Blast|573|18795.5|18795|18796|18432|16%|0.848|
+|Obliterate|250%|16382|19240.8|21594|18432|16%|   |
+|Obliterate Off-hand|250%|8221|10118.4|11904|18432|16%|   |
+|Frost Fever|166|3570|3570.8|3571|18432|16%|0.158|
+|Blood Plague|166|3109|3109.3|3110|18432|16%|0.158|
+|Plague Strike|466+100%|5728|6458.0|7394|18432|16%|   |
+|Plague Strike Off-hand|466+100%|2828|3342.6|3998|18432|16%|   |
+|   |   |   |   |   |   |   |   |
+
 
 https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-done&source=7&start=4284934&end=4623349
 ![image](https://github.com/user-attachments/assets/7a1bd4da-6c41-47b0-ba8c-48808011c4fb)
