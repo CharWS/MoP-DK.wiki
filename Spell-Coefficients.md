@@ -49,7 +49,7 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 |---|---|---|---|---|---|---|
 |Frost Strike|115%|286.6|264|272|741|16%|
 |Frost Strike Off-hand|115%|135.1|133|138|741|16%|
-|Howling Blast|573+0.848|1393|1394|1394|741|16%|
+|Howling Blast|573+0.848|1394|1393|1394|741|16%|
 |Obliterate|250%|284.3|284|287|741|16%|
 |Obliterate Off-hand|250%|142.9|141|145|741|16%|
 |Frost Fever|166+0.158|328|328.4|329|741|16%|
