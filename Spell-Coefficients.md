@@ -52,7 +52,7 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 |Howling Blast|573+0.848|1394|1393|1394|741|16%|
 |Obliterate|250%|284.3|284|287|741|16%|
 |Obliterate Off-hand|250%|142.9|141|145|741|16%|
-|Frost Fever|166+0.158|328|328.4|329|741|16%|
+|Frost Fever|166+0.158|328.4|328|329|741|16%|
 |Blood Plague|166|314.1|314|315|741|16%|
 |Plague Strike|466+100%|405.4|404|406|741|16%|
 |Plague Strike Off-hand|466+100%|202.5|202|203|741|16%|
