@@ -1,12 +1,12 @@
-For non-normalized weapon strikes take: <br>
-```(base weapon damage + (base weapon speed * AP/14)) * weapon strike scaler * other mods```
-For normalized weapon strikes take: 
-``(base weapon damage + (X * AP/14)) * weapon strike scaler * other mods`` 
-where X is a normalization constant varying by weapon type
-2.4 for 1h weapons
-3.3 for 2h weapons
-For coefficient scaling spells take: 
-``(base spell damage + (AP * coefficient)) * mastery * other mods``
+For non-normalized weapon strikes take:<br>
+```(base weapon damage + (base weapon speed * AP/14)) * weapon strike scaler * other mods```<br>
+For normalized weapon strikes take:<br>
+``(base weapon damage + (X * AP/14)) * weapon strike scaler * other mods``<br> 
+where X is a normalization constant varying by weapon type<br>
+2.4 for 1h weapons<br>
+3.3 for 2h weapons<br>
+For coefficient scaling spells take:<br>
+``(base spell damage + (AP * coefficient)) * mastery * other mods``<br>
 
 # Blood
 ## Naked
