@@ -47,15 +47,15 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 ## Naked
 |Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Mastery|
 |---|---|---|---|---|---|---|
-|Frost Strike|115%|264|268.6|272|741|16%|
-|Frost Strike Off-hand|115%|133|135.1|138|741|16%|
-|Howling Blast|573+0.848|1394|1394.0|1394|741|16%|
-|Obliterate|250%|280|284.3|287|741|16%|
-|Obliterate Off-hand|250%|141|142.9|145|741|16%|
+|Frost Strike|115%|286.6|264|272|741|16%|
+|Frost Strike Off-hand|115%|135.1|133|138|741|16%|
+|Howling Blast|573+0.848|1393|1394|1394|741|16%|
+|Obliterate|250%|284.3|284|287|741|16%|
+|Obliterate Off-hand|250%|142.9|141|145|741|16%|
 |Frost Fever|166+0.158|328|328.4|329|741|16%|
-|Blood Plague|166|314|314.1|315|741|16%|
-|Plague Strike|466+100%|404|405.4|406|741|16%|
-|Plague Strike Off-hand|466+100%|202|202.5|203|741|16%|
+|Blood Plague|166|314.1|314|315|741|16%|
+|Plague Strike|466+100%|405.4|404|406|741|16%|
+|Plague Strike Off-hand|466+100%|202.5|202|203|741|16%|
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |
