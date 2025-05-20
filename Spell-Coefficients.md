@@ -5,8 +5,8 @@ For normalized weapon strikes take:<br>
 where X is:<br>
 2.4 for 1h weapons<br>
 3.3 for 2h weapons<br><br>
-For coefficient scaling spells take:<br>
-``(base spell damage + (AP * coefficient)) * mastery * other mods``
+For coefficient scaling abilities take:<br>
+``(base ability damage + (AP * coefficient)) * mastery * other mods``
 
 # Blood
 ## Naked
