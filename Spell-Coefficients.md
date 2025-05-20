@@ -1,4 +1,4 @@
-For non-normalized weapon strikes take: 
+For non-normalized weapon strikes take: <br>
 ```(base weapon damage + (base weapon speed * AP/14)) * weapon strike scaler * other mods```
 For normalized weapon strikes take: 
 ``(base weapon damage + (X * AP/14)) * weapon strike scaler * other mods`` 
