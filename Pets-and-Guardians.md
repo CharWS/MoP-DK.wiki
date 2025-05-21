@@ -29,13 +29,6 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 # Unholy
 ## Army of the Dead
 ## Raise Dead (pet)
-Orc
-|Pet AP|DPS from AP|Dmg from AP|Pet DPS|Pet Dmg Range|Atk Speed|
-|---|---|---|---|---|---|
-|822|58.7|38.61|734.5|1112-1113|1.52|
-|8782|627.3|412.69|1347|2040-2041|1.52|
-|18404|1314|864.47|2087|3162-3163|1.52|
-|25782|1841|1211.18|2655|4022-4023|1.52|
 
 ![image](https://github.com/user-attachments/assets/bccb4a7f-f48a-4443-923a-957802974bbf)
 Using linear regression with these values found ghoul's base dmg to be 996-997 with a base attack speed of 1.6 leading to the formulas:<br>
