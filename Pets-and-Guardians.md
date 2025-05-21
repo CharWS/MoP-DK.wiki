@@ -34,6 +34,7 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 Using these values found ghoul's base dmg to be 996-997 with a base attack speed of 1.6 leading to the formulas:<br>
 ```Ghoul Damage = Player or Ghoul Attack Power/14 * 1.6```<br>
 ```Ghoul DPS = Player or Ghoul Attack Power/14 * 1.6 / Ghoul Attack Speed```<br>
-With ghoul attack speed scaling 1:1 from player haste
+With ghoul inheriting attack power at a ratio of 1:1 from the player<br>
+And ghoul attack speed scaling 1:1 from player haste<br>
 
 ## Summon Gargoyle
