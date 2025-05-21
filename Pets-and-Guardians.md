@@ -37,12 +37,10 @@ Orc
 |18404|1314|864.47|2087|3162-3163|1.52|
 |25782|1841|1211.18|2655|4022-4023|1.52|
 
-17ap/dps
-|Pet AP|DPS from AP|Dmg from AP|Pet DPS|Pet Dmg Range|Atk Speed|
-|---|---|---|---|---|---|
-|822|46.97|30.9|734.5|1112-1113|1.52|
-|8782|501.82|330.15|1347|2040-2041|1.52|
-|18404|1051.65|691.87|2087|3162-3163|1.52|
-|25782|1473.25|969.42|2655|4022-4023|1.52|
+![image](https://github.com/user-attachments/assets/bccb4a7f-f48a-4443-923a-957802974bbf)
+Using linear regression with these values found ghoul's base dmg to be 996-997 with a base attack speed of 1.6 leading to the formulas:<br>
+```Ghoul Damage = Player or Ghoul Attack Power/14 * 1.6```<br>
+```Ghoul DPS = Player or Ghoul Attack Power/14 * 1.6 / Ghoul Attack Speed```<br>
+With ghoul attack speed scaling 1:1 from player haste
 
 ## Summon Gargoyle
