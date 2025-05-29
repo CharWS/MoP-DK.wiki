@@ -31,7 +31,7 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 ## Raise Dead (pet)
 
 ![image](https://github.com/user-attachments/assets/10d2169c-982b-4ba9-8c5e-11618f7b3e99)
-Using these values found ghoul's base dmg to be 996-997 with a base attack speed of 1.6 leading to the formulas:<br>
+Using these values found ghoul's base dmg to be 996-997 with a base attack speed of 1.6 leading to the base formulas:<br>
 ```Ghoul Damage = Player or Ghoul Attack Power/14 * 1.6```<br>
 ```Ghoul DPS = Player or Ghoul Attack Power/14 * 1.6 / Ghoul Attack Speed```<br>
 With ghoul inheriting attack power at a ratio of 1:1 from the player<br>
