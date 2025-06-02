@@ -1,9 +1,11 @@
 # PPM Runeforges:
 ## Cinderglacier
+Cinderglacier has some unique interactions with spells as to how its buff is consumed, specifically abilities that don't deal direct shadow or frost damage will not consume a stack (this means outbreak, death and decay, pestilence, plague strike, and soul reaper will not consume a stack). For AOE abilities such as howling blast and blood boil they will consume all stacks of cinderglacier available and gain the benefit of the buff for each target they hit. For death and decay as a ticking shadow effect it will benefit from the damage bonus from cinderglacier dynamically for as long as the buff is active while death and decay is ticking. Diseases applied with cinderglacier active will snapshot the damage bonus over their duration. Soul reaper cast with cinderglacier active will gain the benefit of the buff for the shadow proc damage.
 ## Fallen Crusader
 
 # Static Runeforges:
 ## Razorice
+The debuff applied by razorice only benefits the death knight who applied it.
 ## Lichbane
 ## Nerubian Carapace
 ## Stoneskin Gargoyle
@@ -13,6 +15,8 @@
 ## Spellbreaking
 
 # Procs
-## Killing Machine
-## Sudden Doom
-## Crimson Scourge
+## Killing Machine 6ppm no ICD
+## Sudden Doom 3ppm no ICD
+## Crimson Scourge 10% on hit
+
+https://web.archive.org/web/20120921083844/http://blue.mmo-champion.com/topic/233359-beta-class-balance-analysis-pt-ii/ lists KM and SD proc chance
