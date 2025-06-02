@@ -23,8 +23,21 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 ## Dancing Rune Weapon
 
 # Frost
+https://classic.warcraftlogs.com/reports/tnZFkgwYXAyBJ2xC?fight=last&type=damage-done&source=16
+![image](https://github.com/user-attachments/assets/d2aead94-e7c2-49fd-b6cb-b17168be46cd)
+
 ## Army of the Dead
+
+|Avg Hit|Min Hit|Max Hit|AP|
+|---|---|---|---|
+|515.4|463|580|674|
+|||||
 ## Raise Dead (guardian)
+
+|Avg Hit|Min Hit|Max Hit|AP|
+|---|---|---|---|
+|822.4|741|927|674|
+|||||
 
 # Unholy
 ## Army of the Dead
