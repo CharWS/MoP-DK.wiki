@@ -32,8 +32,10 @@ https://classic.warcraftlogs.com/reports/4vYmA7xnNCT8KLFZ?fight=7&type=damage-do
 ![image](https://github.com/user-attachments/assets/b85662bb-2153-4ba2-ad54-49f9744b7a1d)
 https://classic.warcraftlogs.com/reports/4vYmA7xnNCT8KLFZ?fight=8&type=damage-done&source=16
 ![image](https://github.com/user-attachments/assets/d0b25aa9-df46-4614-9b8e-8a8bda4ca7c7)
-https://classic.warcraftlogs.com/reports/4vYmA7xnNCT8KLFZ?fight=10&type=damage-done&source=16
+https://classic.warcraftlogs.com/reports/4vYmA7xnNCT8KLFZ?fight=9&type=damage-done&source=16
 ![image](https://github.com/user-attachments/assets/d2e7df56-e03e-4b29-bce4-2476386d2a57)
+https://classic.warcraftlogs.com/reports/4vYmA7xnNCT8KLFZ?fight=10&type=damage-done&source=16
+![image](https://github.com/user-attachments/assets/5ccfe1c8-2acc-43fb-b84c-04fec468a1f7)
 
 ## Army of the Dead
 
