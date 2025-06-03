@@ -24,7 +24,7 @@ For coefficient scaling abilities take:<br>
 |Death and Decay|26|69.1|69|70|674|0.064|
 |Soul Reaper|130%|130.4|130|131|674|   |
 |Melee|8-12|100.5|99|102|674|   |
-|Blood Plague|166|303.6|303|304|674|   |
+|Blood Plague|196|303.6|303|304|674|   |
 |Plague Strike|466+100%|412.8|411|414|674|   |
 |Death Coil|929|1275.5|1275|1276|674|0.514|
 |   |   |   |   |   |674|   |
@@ -46,7 +46,7 @@ https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-don
 |Death and Decay|26|843.9|843|844|12780|0.064|
 |Soul Reaper|130%|2324.9|2323|2326|12780|   |
 |Melee|8-12|1788.3|1787|1790|12780|   |
-|Blood Plague|166|2216.1|2216|2217|12780|   |
+|Blood Plague|196|2216.1|2216|2217|12780|   |
 |Plague Strike|466+100%|2270.4|2268|2271|12780|   |
 |Death Coil|929|7498|7498|7498|12780|0.514|
 |   |   |   |   |   |12780|   |
@@ -65,7 +65,7 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 |Obliterate|250%|284.3|284|287|741|16%|   |
 |Obliterate Off-hand|250%|142.9|141|145|741|16%|   |
 |Frost Fever|166|328.4|328|329|741|16%|0.158|
-|Blood Plague|166|314.1|314|315|741|16%|0.158|
+|Blood Plague|196|314.1|314|315|741|16%|0.158|
 |Plague Strike|466+100%|405.4|404|406|741|16%|   |
 |Plague Strike Off-hand|466+100%|202.5|202|203|741|16%|   |
 |   |   |   |   |   |   |   |   |
@@ -83,7 +83,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-d
 |Obliterate|250%|16382|19240.8|21594|18432|16%|   |
 |Obliterate Off-hand|250%|8221|10118.4|11904|18432|16%|   |
 |Frost Fever|166|3570|3570.8|3571|18432|16%|0.158|
-|Blood Plague|166|3109|3109.3|3110|18432|16%|0.158|
+|Blood Plague|196|3109|3109.3|3110|18432|16%|0.158|
 |Plague Strike|466+100%|5728|6458.0|7394|18432|16%|   |
 |Plague Strike Off-hand|466+100%|2828|3342.6|3998|18432|16%|   |
 |   |   |   |   |   |   |   |   |
@@ -100,7 +100,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 |Death Coil|954|1621.7|1621|1622|822|20%|
 |Blood Boil|3249|4825.4|4447|5192|822|20%|
 |Scourge Strike|597+135%|703.3|701|705|822|20%|
-|Blood Plague|166|627.8|627|628|822|20%|
+|Blood Plague|196|627.8|627|628|822|20%|
 |Frost Fever|140|473.5|473|474|822|20%|
 |Festering Strike|540+200%|966.9|965|969|822|20%|
 |Death and Decay|26|94.3|94|95|822|20%|
@@ -119,7 +119,7 @@ https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24
 |Death Coil|954|11701.6|11701|11702|10918|20%|
 |Blood Boil|3249|6956.8|6456|7312|10918|20%|
 |Scourge Strike|597+135%|4087|4085|4089|10918|20%|
-|Blood Plague|166|5585.1|5585|5586|10918|20%|
+|Blood Plague|196|5585.1|5585|5586|10918|20%|
 |Frost Fever|140|4604.9|4604|4605|10918|20%|
 |Festering Strike|540+200%|5980|5978|5982|10918|20%|
 |Death and Decay|26|1349.4|1349|1350|10918|20%|
