@@ -12,22 +12,22 @@ For coefficient scaling abilities take:<br>
 
 # Blood
 ## Naked
-|Spell Name|Base Dmg|Avg Dmg|Min Dmg|Max Dmg|Attack Power|Coeff|
-|---|---|---|---|---|---|---|
-|DRW Melee|   |1830.4|1296|2542|674|   |
-|DRW Blood Plague|   |309.5|309|310|674|   |
-|Blood Parasite|   |480.5|480|481|674|   |
-|Blood Boil|3249|4297.1|3919|4746|674|   |
-|Death Strike|499+185%|1125.9|1123|1129|674|   |
-|Rune Strike|200%|307.3|305|310|674|0.1|
-|Heart Strike|459|487.6|486|489|674|   |
-|Death and Decay|26|69.1|69|70|674|0.064|
-|Soul Reaper|130%|130.4|130|131|674|   |
-|Melee|8-12|100.5|99|102|674|   |
-|Blood Plague|196|303.6|303|304|674|   |
-|Plague Strike|466+100%|412.8|411|414|674|   |
-|Death Coil|929|1275.5|1275|1276|674|0.514|
-|   |   |   |   |   |674|   |
+|Spell Name|Base Dmg|Weapon Dmg|Coefficient|
+|---|---|---|---|
+|DRW Melee|   |   |   |
+|DRW Blood Plague|   |   |   |
+|Blood Parasite|   |   |   |
+|Blood Boil|3249|N/A|   |
+|Death Strike|499|185%|   |
+|Rune Strike|N/A|200%|0.1|
+|Heart Strike|459|105%|   |
+|Death and Decay|26|N/A|   |0.064|
+|Soul Reaper Hit|   |130%|   |
+|Soul Reaper Tick|60,000|N/A|1.2|
+|Blood Plague|196|N/A|0.185|
+|Plague Strike|466|100%|   |
+|Death Coil|929|N/A|0.514|
+
 
 
 https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-done&source=2
