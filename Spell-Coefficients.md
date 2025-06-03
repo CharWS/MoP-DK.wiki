@@ -13,7 +13,7 @@ For coefficient scaling abilities take:<br>
 # Blood
 
 |Spell Name|Base Dmg|Weapon Scaler|Coefficient|
-|---|:-:|:-:|---|
+|---|:-:|:-:|:-:|
 |DRW Melee|   |   |   |
 |DRW Blood Plague|   |   |   |
 |Blood Parasite|   |   |   |
@@ -42,7 +42,7 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 # Frost
 
 |Spell Name|Base Dmg|Weapon Scaler|Coefficient|
-|---|:-:|:-:|---|
+|---|:-:|:-:|:-:|
 |Frost Strike|   |115%|   |
 |Frost Strike Off-hand|   |115%|   |
 |Howling Blast|573|N/A|0.848|
@@ -66,7 +66,7 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 # Unholy
 
 |Spell Name|Base Dmg|Weapon Scaler|Coefficient|
-|---|:-:|:-:|---|
+|---|:-:|:-:|:-:|
 |Death Coil|954|N/A|0.514|
 |Blood Boil|3859|N/A|0.11|
 |Scourge Strike Physical|597|135%|   |
