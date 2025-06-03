@@ -17,17 +17,17 @@ For coefficient scaling abilities take:<br>
 |DRW Melee|   |   |   |
 |DRW Blood Plague|   |   |   |
 |Blood Parasite|   |   |   |
-|Blood Boil|3859|N/A|0.11|
+|Blood Boil|3859|   |0.11|
 |Death Strike|499|185%|   |
 |Rune Strike|   |200%|0.1|
 |Heart Strike|545|105%|   |
-|Death and Decay Tick|26|N/A|0.064|
+|Death and Decay Tick|26|   |0.064|
 |Soul Reaper Hit|   |130%|   |
-|Soul Reaper Tick|60,000|N/A|1.2|
-|Blood Plague Tick|196|N/A|0.158|
-|Frost Fever Tick|166|N/A|0.158|
+|Soul Reaper Tick|60,000|   |1.2|
+|Blood Plague Tick|196|   |0.158|
+|Frost Fever Tick|166|   |0.158|
 |Plague Strike|466|100%|   |
-|Death Coil|929|N/A|0.514|
+|Death Coil|929|   |0.514|
 
 ## Naked testing logs
 
@@ -45,11 +45,11 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 |---|:-:|:-:|:-:|
 |Frost Strike|   |115%|   |
 |Frost Strike Off-hand|   |115%|   |
-|Howling Blast|573|N/A|0.848|
+|Howling Blast|573|   |0.848|
 |Obliterate|   |250%|   |
 |Obliterate Off-hand|   |250%|   |
-|Frost Fever Tick|166|N/A|0.158|
-|Blood Plague Tick|196|N/A|0.158|
+|Frost Fever Tick|166|   |0.158|
+|Blood Plague Tick|196|   |0.158|
 |Plague Strike|466|100%|   |
 |Plague Strike Off-hand|466|100%|   |
 
@@ -67,13 +67,13 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 
 |Spell Name|Base Dmg|Weapon Scaler|Coefficient|
 |---|:-:|:-:|:-:|
-|Death Coil|954|N/A|0.514|
-|Blood Boil|3859|N/A|0.11|
+|Death Coil|954|   |0.514|
+|Blood Boil|3859|   |0.11|
 |Scourge Strike Physical|597|135%|   |
-|Blood Plague Tick|196|N/A|0.158|
-|Frost Fever Tick|166|N/A|0.158|
+|Blood Plague Tick|196|   |0.158|
+|Frost Fever Tick|166|   |0.158|
 |Festering Strike|540|200%|   |
-|Death and Decay Tick|26|N/A|0.064|
+|Death and Decay Tick|26|   |0.064|
 |Plague Strike|466|100%|   |
 
 ## Naked testing logs
