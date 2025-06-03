@@ -21,7 +21,7 @@ For coefficient scaling abilities take:<br>
 |Death Strike|499|185%|   |
 |Rune Strike|N/A|200%|0.1|
 |Heart Strike|545|105%|   |
-|Death and Decay Tick|26|N/A|   |0.064|
+|Death and Decay Tick|26|N/A|0.064|
 |Soul Reaper Hit|   |130%|   |
 |Soul Reaper Tick|60,000|N/A|1.2|
 |Blood Plague Tick|196|N/A|0.158|
