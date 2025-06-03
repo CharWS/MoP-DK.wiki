@@ -24,9 +24,12 @@ https://www.warcraftlogs.com/reports/Qfk8bcJA3DCn9zXZ?fight=last&type=damage-don
 
 # Frost
 
-Naked
 https://classic.warcraftlogs.com/reports/tnZFkgwYXAyBJ2xC?fight=last&type=damage-done&source=16
 ![image](https://github.com/user-attachments/assets/d2aead94-e7c2-49fd-b6cb-b17168be46cd)
+https://classic.warcraftlogs.com/reports/tnZFkgwYXAyBJ2xC?fight=5&type=damage-done&source=16
+![image](https://github.com/user-attachments/assets/60e8ed47-118a-41bd-a946-0ed2f6747ba0)
+
+![image](https://github.com/user-attachments/assets/a131f9b1-513f-442c-ae40-5b982270c6c7)
 
 ## Army of the Dead
 
@@ -34,6 +37,8 @@ https://classic.warcraftlogs.com/reports/tnZFkgwYXAyBJ2xC?fight=last&type=damage
 |---|---|---|---|
 |515.4|463|580|674|
 |||||
+||||20600|
+|1766.3|1599|2000|23718|
 
 ## Raise Dead (guardian)
 
@@ -41,24 +46,8 @@ https://classic.warcraftlogs.com/reports/tnZFkgwYXAyBJ2xC?fight=last&type=damage
 |---|---|---|---|
 |822.4|741|927|674|
 |||||
-
-Full gear
-https://classic.warcraftlogs.com/reports/tnZFkgwYXAyBJ2xC?fight=5&type=damage-done&source=16
-![image](https://github.com/user-attachments/assets/60e8ed47-118a-41bd-a946-0ed2f6747ba0)
-
-## Army of the Dead
-
-|Avg Hit|Min Hit|Max Hit|AP|
-|---|---|---|---|
-|1766.3|1599|2000|23718|
-|||||
-
-## Raise Dead (guardian)
-
-|Avg Hit|Min Hit|Max Hit|AP|
-|---|---|---|---|
+||||20600|
 |2853.1|2558|3199|23718|
-|||||
 
 
 # Unholy
