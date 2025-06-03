@@ -19,7 +19,7 @@ For coefficient scaling abilities take:<br>
 |Blood Parasite|   |   |   |
 |Blood Boil|3859|N/A|0.11|
 |Death Strike|499|185%|   |
-|Rune Strike|N/A|200%|0.1|
+|Rune Strike|   |200%|0.1|
 |Heart Strike|545|105%|   |
 |Death and Decay Tick|26|N/A|0.064|
 |Soul Reaper Hit|   |130%|   |
