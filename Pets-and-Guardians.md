@@ -30,4 +30,4 @@ Deals shadowfrost damage that scales with unholy mastery<br>
 ``avg garg strike = (624 + (garg spellpower * 0.826)) * mastery``<br>
 Where the Gargoyle's spellpower is equal to ``Attack Power * 0.7``
 
-https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206
+[testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206)
