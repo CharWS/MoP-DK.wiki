@@ -1,7 +1,7 @@
 For non-normalized weapon strikes take:<br>
 ```(base weapon damage + (base weapon speed * AP/14)) * weapon strike scaler * other mods```<br><br>
 For normalized weapon strikes take:<br>
-```((base weapon damage + base ability damage)(X * AP/14)) * weapon strike scaler * other mods```<br>
+```((base weapon damage + base ability damage) + (X * AP/14)) * weapon strike scaler * other mods```<br>
 If a weapon strike has a coefficient as well such as Rune Strike its formula would be:<br>
 ```((base weapon damage + base ability damage + AP * coefficient)(X * AP/14)) * weapon strike scaler * other mods```<br>
 where X is:<br>
