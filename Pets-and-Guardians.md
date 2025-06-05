@@ -7,9 +7,13 @@ Inherits a combination of player hit and expertise for its own values
 [testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206)
 
 ## Raise Dead (guardian)
+``Melee Damage = 998 + AP * 0.1144``<br>
+Scales attack speed 1:1 with player haste<br>
+Inherits a combination of player hit and expertise for its own values
 
 # Blood
 ## Bloodworms
+``Worm Damage = 686 + AP * 0.0787``<br>
 
 ## Dancing Rune Weapon
 
