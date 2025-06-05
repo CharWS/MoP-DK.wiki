@@ -25,9 +25,9 @@ And ghoul attack speed scaling 1:1 from player haste<br>
 
 ## Summon Gargoyle
 Deals shadowfrost damage that scales with unholy mastery<br>
-``min garg strike = (471 + (garg spellpower * 0.826)) * mastery``<br>
-``max garg strike = (777 + (garg spellpower * 0.826)) * mastery``<br>
-``avg garg strike = (624 + (garg spellpower * 0.826)) * mastery``<br>
+``min gargoyle strike = (471 + (gargoyle spellpower * 0.826)) * mastery``<br>
+``max gargoyle strike = (777 + (gargoyle spellpower * 0.826)) * mastery``<br>
+``avg gargoyle strike = (624 + (gargoyle spellpower * 0.826)) * mastery``<br>
 Where the Gargoyle's spellpower is equal to ``Attack Power * 0.7``
 
 [testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206)
