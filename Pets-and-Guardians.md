@@ -2,14 +2,14 @@
 ## Army of the Dead
 ``Melee Damage = 623 + AP/14``<br>
 Scales attack speed 1:1 with player haste<br>
-Inherits a combination of player hit and expertise for its own values
+Inherits a combination of player hit and expertise for its own values<br>
 
 [testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206)
 
 ## Raise Dead (guardian)
 ``Melee Damage = 998 + AP * 0.1144``<br>
 Scales attack speed 1:1 with player haste<br>
-Inherits a combination of player hit and expertise for its own values
+Inherits a combination of player hit and expertise for its own values<br>
 
 # Blood Specific
 ## Bloodworms
@@ -35,6 +35,6 @@ Deals shadowfrost damage that scales with unholy mastery<br>
 ``min gargoyle strike = (471 + (gargoyle spellpower * 0.826)) * mastery``<br>
 ``max gargoyle strike = (777 + (gargoyle spellpower * 0.826)) * mastery``<br>
 ``avg gargoyle strike = (624 + (gargoyle spellpower * 0.826)) * mastery``<br>
-Where the Gargoyle's spellpower is equal to ``Attack Power * 0.7``
+Where the Gargoyle's spellpower is equal to ``Attack Power * 0.7``<br>
 
 [testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206)
