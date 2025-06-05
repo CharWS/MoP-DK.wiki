@@ -4,6 +4,8 @@
 Scales attack speed 1:1 with player haste<br>
 Inherits a combination of player hit and expertise for its own values
 
+[testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206)
+
 ## Raise Dead (guardian)
 
 # Blood
@@ -22,3 +24,10 @@ With ghoul inheriting attack power at a ratio of 1:1 from the player<br>
 And ghoul attack speed scaling 1:1 from player haste<br>
 
 ## Summon Gargoyle
+Deals shadowfrost damage that scales with unholy mastery<br>
+``min garg strike = (471 + (garg spellpower * 0.826)) * mastery``<br>
+``max garg strike = (777 + (garg spellpower * 0.826)) * mastery``<br>
+``avg garg strike = (624 + (garg spellpower * 0.826)) * mastery``<br>
+Where the Gargoyle's spellpower is equal to ``Attack Power * 0.7``
+
+https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-49206
