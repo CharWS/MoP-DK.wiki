@@ -31,12 +31,12 @@ For coefficient scaling abilities take:<br>
 
 ## Naked testing logs
 
-https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-done&source=2
+[naked blood test logs](https://www.warcraftlogs.com/reports/ZP1gKA6QRC9TnLB7?fight=last&type=damage-done&source=2)
 ![naked blood](https://github.com/user-attachments/assets/787318dd-9a98-4208-bbf8-6d3cbc69f749)
 
 ## With Gear testing logs
 
-https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-done&source=2
+[geared blood test logs](https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-done&source=2)
 ![gear blood](https://github.com/user-attachments/assets/fc393eeb-3d34-4fa9-904b-d90c5b9879b7)
 
 # Frost
@@ -55,12 +55,12 @@ https://www.warcraftlogs.com/reports/h1JpZMdaCDzBc7Fr?fight=last&type=damage-don
 
 ## Naked testing logs
 
-https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-done&source=7
+[naked frost test logs](https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=20&type=damage-done&source=7)
 ![image](https://github.com/user-attachments/assets/b8b976b6-2e8c-46c2-a710-98fd226c4361)
 
 ## With gear testing logs
 
-https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-done&source=7&start=4284934&end=4623349
+[geared frost test logs](https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-done&source=7&start=4284934&end=4623349)
 ![image](https://github.com/user-attachments/assets/7a1bd4da-6c41-47b0-ba8c-48808011c4fb)
 
 # Unholy
@@ -78,10 +78,10 @@ https://classic.warcraftlogs.com/reports/8WHpNcadbhLqz1mG?fight=11&type=damage-d
 
 ## Naked testing logs
 
-https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24%23244F4B%24auras-gained%24-1%240.0.0.Any%243538154.0.0.DeathKnight%24true%240.0.0.Any%24true%2457330%24false%24true&type=damage-done&source=2
+[naked unholy test logs](https://www.warcraftlogs.com/reports/h8pvVPCj14cLB6FN?fight=last&pins=2%24Off%24%23244F4B%24auras-gained%24-1%240.0.0.Any%243538154.0.0.DeathKnight%24true%240.0.0.Any%24true%2457330%24false%24true&type=damage-done&source=2)
 ![naked unholy](https://github.com/user-attachments/assets/71a77708-5963-43fc-8884-96767bedb74c)
 
 ## With gear testing logs
 
-https://www.warcraftlogs.com/reports/xTH8wvraC7PkWzBL?fight=last&type=damage-done&source=2
+[geared unholy test logs](https://www.warcraftlogs.com/reports/xTH8wvraC7PkWzBL?fight=last&type=damage-done&source=2)
 ![gear unholy](https://github.com/user-attachments/assets/12f8c5e1-8378-42e0-968a-71eef29bec81)
