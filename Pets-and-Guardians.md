@@ -11,7 +11,7 @@ Inherits a combination of player hit and expertise for its own values
 Scales attack speed 1:1 with player haste<br>
 Inherits a combination of player hit and expertise for its own values
 
-# Blood
+# Blood Specific
 ## Bloodworms
 ``Worm Damage = 686 + AP * 0.0787``<br>
 
@@ -20,7 +20,7 @@ Inherits a combination of player hit and expertise for its own values
 [blood test log 1](https://www.warcraftlogs.com/reports/GYxDhvX6gr29H483?boss=-3&difficulty=0&source=1&type=damage-done&start=10120096&end=11248424)<br>
 [blood test log 2](https://www.warcraftlogs.com/reports/W394B6DZ7VxJ1cAL?fight=32&source=1&type=damage-done)
 
-# Unholy
+# Unholy Specific
 ## Raise Dead (pet)
 
 ![image](https://github.com/user-attachments/assets/10d2169c-982b-4ba9-8c5e-11618f7b3e99)
