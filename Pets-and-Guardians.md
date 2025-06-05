@@ -17,7 +17,7 @@ Inherits a combination of player hit and expertise for its own values
 
 ## Dancing Rune Weapon
 
-[blood test log 1](https://www.warcraftlogs.com/reports/GYxDhvX6gr29H483?boss=-3&difficulty=0&source=1&type=damage-done&start=10120096&end=11248424)
+[blood test log 1](https://www.warcraftlogs.com/reports/GYxDhvX6gr29H483?boss=-3&difficulty=0&source=1&type=damage-done&start=10120096&end=11248424)<br>
 [blood test log 2](https://www.warcraftlogs.com/reports/W394B6DZ7VxJ1cAL?fight=32&source=1&type=damage-done)
 
 # Unholy
