@@ -52,6 +52,7 @@ For coefficient scaling abilities take:<br>
 |Blood Plague Tick|196|   |0.158|
 |Plague Strike|466|100%|   |
 |Plague Strike Off-hand|466|100%|   |
+Howling blast's base damage and coefficient are notably scaled up by 1.15 as a result of a patch 5.4.0 tuning hotfix it received, so could also model the spell as 487 base damage with a 0.7208 coefficient and a 1.15 damage multiplier.
 
 ## Naked testing logs
 
