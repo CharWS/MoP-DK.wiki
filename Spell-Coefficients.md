@@ -53,7 +53,7 @@ For coefficient scaling abilities take:<br>
 |Plague Strike|466|100%|   |
 |Plague Strike Off-hand|466|100%|   |
 
-Howling blast's base damage and coefficient are notably scaled up by 1.15 as a result of a patch 5.4.0 tuning hotfix it received, so could also model the spell as 487 base damage with a 0.7208 coefficient and a 1.15 damage multiplier.
+Howling blast's base damage and coefficient are notably scaled up by 1.15 as a result of a patch 5.4.0 tuning hotfix it received, so could also model the spell as 487 base damage with a 0.738 coefficient and a 1.15 damage multiplier. This would better match how the spell is coded in game.
 
 ## Naked testing logs
 
