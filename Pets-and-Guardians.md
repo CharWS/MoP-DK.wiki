@@ -14,6 +14,8 @@ Inherits a combination of player hit and expertise for its own values<br>
 # Blood Specific
 ## Bloodworms
 ``Worm Damage = 686 + AP * 0.0787``<br>
+## Army of the Dead
+For blood there has been classic specific tuning that removes the AP scaling of Army of the Dead ghouls gain from vengeance, they continue to scale normally from other sources of AP and other stats.
 
 ## Dancing Rune Weapon
 
