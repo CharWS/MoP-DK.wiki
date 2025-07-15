@@ -3,6 +3,7 @@
 ``Melee Damage = 623 + AP/14``<br>
 Scales attack speed 1:1 with player haste<br>
 Inherits a combination of player hit and expertise for its own values<br>
+Has specific tuning interaction if Blood specialization (see below)<br>
 
 [AotD testing logs](https://www.warcraftlogs.com/reports/pfXQg3HRnkCNPhZD?boss=-3&difficulty=0&type=damage-done&source=1&ability=-42650)
 
