@@ -51,6 +51,8 @@ For coefficient scaling abilities take:<br>
 |Plague Strike|466|100%|   |
 |Plague Strike Off-hand|466|100%|   |
 
+Frost has had some tuning changes done to it since launch for Howling blast (the aoe splash damage is increased to 65% from 50%), Obliterate and Soul reaper (benefit from 10% of mastery if using a 2h, and 50% of mastery if dual wielding)
+
 Howling blast's coefficient is notably scaled up by 1.15 as a result of a patch 5.4.0 tuning hotfix it received, so could also model the spell as 573 base damage with a 0.738 coefficient and a 1.15 multiplier. This would better match how the spell is coded in game.
 
 ## Naked testing logs
