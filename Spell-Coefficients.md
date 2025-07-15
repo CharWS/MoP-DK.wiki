@@ -2,8 +2,6 @@ For non-normalized weapon strikes take:<br>
 ```(base weapon damage + (base weapon speed * AP/14)) * weapon strike scaler * other mods```<br><br>
 For normalized weapon strikes take:<br>
 ```((base weapon damage + base ability damage) + (X * AP/14)) * weapon strike scaler * other mods```<br>
-If a weapon strike has a coefficient as well such as Rune Strike its formula would be:<br>
-```((base weapon damage + base ability damage + AP * coefficient) + (X * AP/14)) * weapon strike scaler * other mods```<br>
 where X is:<br>
 2.4 for 1h weapons<br>
 3.3 for 2h weapons<br><br>
@@ -19,7 +17,7 @@ For coefficient scaling abilities take:<br>
 |Blood Parasite|   |   |   |
 |Blood Boil|3859|   |0.11|
 |Death Strike|499|185%|   |
-|Rune Strike|   |200%|0.1|
+|Rune Strike|   |200%|   |
 |Heart Strike|545|105%|   |
 |Death and Decay Tick|26|   |0.064|
 |Soul Reaper Hit|   |130%|   |
